@@ -1,3 +1,21 @@
+# Hey, I'm Tejas 👋
+
+Mechanical Engineering undergrad at **Sinhgad Academy of Engineering (SPPU)** who builds **Android apps**, **AI tools**, and **CAD/simulation models**. Bridging core mechanical design with modern mobile & LLM workflows.
+
+- 🎓 **Studying:** B.E. in Mechanical Engineering (2028) — Pune, India
+- 📱 **Building:** **TEJ AI** (Android AI chatbot powered by Gemini & Groq APIs) & **Mileage & Fuel Calculator**
+- ⚙️ **Core Focus:** CAD & Assembly Design, Mechatronics, Automotive Systems, and Applied AI
+- 💬 **Ask me about:** SOLIDWORKS, CATIA, MATLAB/Simulink, Kotlin Android dev, and Master Prompt Engineering
+
+---
+
+## Featured Projects
+
+* **TEJ AI** — Custom Android AI assistant built in Android Studio with Kotlin, integrating Gemini and Groq LLM APIs for fast, clean mobile workflows.
+* **Mileage & Fuel Calculator** — Practical Android utility app engineered to compute real-time vehicle mileage and fuel consumption.
+
+---
+
 ## Tech Stack & Skills
 
 * **Programming & Mobile Development:** Python, Kotlin, Android Studio, LLM API Integration (Gemini & Groq), Git, GitHub

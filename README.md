@@ -1,6 +1,6 @@
 # Hey, I'm Tejas 👋
 
-Mechanical Engineering undergrad at **Sinhgad Academy of Engineering (SPPU)** who builds **Android apps**, **AI tools**, and **CAD/simulation models**. Bridging core mechanical design with modern mobile & LLM workflows.
+Mechanical Engineering undergrad at **(SPPU)** who builds **Android apps**, **AI tools**, and **CAD/simulation models**. Bridging core mechanical design with modern mobile & LLM workflows.
 
 - 🎓 **Studying:** B.E. in Mechanical Engineering (2028) — Pune, India
 - 📱 **Building:** **TEJ AI** (Android AI chatbot powered by Gemini & Groq APIs) & **Mileage & Fuel Calculator**

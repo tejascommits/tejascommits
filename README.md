@@ -1,27 +1,37 @@
-# Hey, I'm Tejas 👋
+# Hey, I'm Tejas Londhe (`@tejascommits`) 👋
 
-Mechanical Engineering undergrad at **SPPU University** who builds **Android apps**, **AI tools**, and **CAD/simulation models**. Bridging core mechanical design with modern mobile & LLM workflows.
+Mechanical Engineering undergrad at **SPPU University** (Pune, Maharashtra, India) building **Android apps**, **Python & FastAPI tools**, **AI utilities**, and **CAD/simulation models**.
 
 - 🎓 **Studying:** B.E. in Mechanical Engineering (2028) — Pune, India
-- 📱 **Building:** **TEJ AI** (Android AI chatbot powered by Gemini & Groq APIs) & **Mileage & Fuel Calculator**
+- 📱 **Latest Build:** [**T-Board**](https://github.com/tejascommits/T-Board) — Enhanced Gboard `18.8.4` mod with AI Writing Tools, Rambler voice dictation & custom dark-glass icon
+- 🛠️ **Building:** Android apps (Kotlin & Java), local Python/FastAPI tools, desktop utilities, and Gemini/Groq AI workflows
 - ⚙️ **Core Focus:** CAD & Assembly Design, Mechatronics, Automotive Systems, and Applied AI
-- 💬 **Ask me about:** SOLIDWORKS, CATIA, MATLAB/Simulink, Kotlin Android dev, and Master Prompt Engineering
+- 💬 **Ask me about:** Android Studio, Python, FastAPI, SOLIDWORKS, CATIA, MATLAB/Simulink, and Prompt Engineering
 
 ---
 
 ## Featured Projects
 
-* **TEJ AI** — Custom Android AI assistant built in Android Studio with Kotlin, integrating Gemini and Groq LLM APIs for fast, clean mobile workflows.
-* **Mileage & Fuel Calculator** — Practical Android utility app engineered to compute real-time vehicle mileage and fuel consumption.
+| Project | Description | Stack |
+| --- | --- | --- |
+| [**T-Board**](https://github.com/tejascommits/T-Board) | Enhanced Gboard `18.8.4` mod with AI Writing Tools, Gemini Rambler voice dictation, custom dark-glass icon, Material You theming, and built-in GitHub updates. | Android • Gboard |
+| [**pdf-toolkit**](https://github.com/tejascommits/pdf-toolkit) | Local PDF Toolkit web app — merge, split, rotate, images-to-PDF, extract text, target-size compress, and protect/unlock. | Python • FastAPI • PyPDF • PyMuPDF |
+| [**PyMonitor**](https://github.com/tejascommits/PyMonitor) | Compact black-and-white Windows system monitor desktop app. | Python • Tkinter |
+| [**pixel-currency**](https://github.com/tejascommits/pixel-currency) | Clean dashboard for daily exchange rates and currency conversion. | Python • CSS |
+| [**calculator**](https://github.com/tejascommits/calculator) | Native Android calculator with calculation history, 10 unit converters, customizable themes, and keypad haptics. | Java • Android |
+| [**TEJ-AI**](https://github.com/tejascommits/TEJ-AI) | Android AI chatbot app integrating Google AI / Gemini APIs. | Kotlin • Android |
+| [**Mileage-And-Fuel-Calculator**](https://github.com/tejascommits/Mileage-And-Fuel-Calculator) | Practical Android utility to calculate real-time vehicle mileage and fuel consumption. | Kotlin • Android |
 
 ---
 
 ## Tech Stack & Skills
 
-* **Programming & Mobile Development:** Python, Kotlin, Android Studio, LLM API Integration (Gemini & Groq), Git, GitHub
+* **Programming & App Development:** Python, Kotlin, Java, FastAPI, Android Studio, LLM API Integration (Gemini & Groq), Git, GitHub
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![LLM API Integration](https://img.shields.io/badge/LLM%20API%20Integration-111827?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
